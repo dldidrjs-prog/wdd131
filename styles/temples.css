@@ -46,11 +46,19 @@ header {
 #menu::before {
     content: "☰";
 }
+
+/* hamButton.classList.toggle("open"); 기능으로
+menu에 open 클래스가 생긴다.
+#menu.open의 뜻은 id가 menu이면서 class가 open인 것.
+즉 아래 조건과 일치하는 문서를 선택하여 x라는 컨텐츠를 덧붙인다. */
 #menu.open::before {
     content: "✖";
 }
 
-
+/* 화면 작을떈 nav가 가려지고, menu버튼(햄버거)이 평소에 보인다.
+    화면이 커지면 large.css에 있는 최소 600px조건에 있는 것 처럼,
+    menu버튼이 가려지고 nav가 플렉스로 보여진다.
+     */
 nav {
     font-family: var(--body-font);
     /* display: none; 혹은 max-height: 0; & overflow: hidden;
@@ -65,6 +73,10 @@ nav {
     align-items: center;
     /* 글 세로 중앙 정렬 */
 }
+
+/* nav.classList.toggle("open"); js통해 눌러지면
+nav에 open 클래스가 추가되면서 nav.open 즉, open이 있는 nav가 선택된다.
+아래 설정으로 display가 보이게 되는것이다.(버튼눌러서 메뉴화면 아래로 펼쳐짐) */
 nav.open {
     display: flex;
     max-height: 400px;

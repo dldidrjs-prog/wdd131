@@ -1,45 +1,35 @@
-// 변수들 선택, 할당. input, button, list
 const input = document.querySelector('#favchap')
 const button = document.querySelector('button')
 const list = document.querySelector('#list')
 
+
+// 버튼에 클릭시 이벤트만들기
 button.addEventListener('click', function() {
-	if (input.value.trim() !== '') {
+    // const trim이 이벤트리스너 안에 있어야 작동이됨. 밖에있으면 그전에 실행되어 안됨.
+    const trim = input.value.trim();
+    if (trim !== "") {
 
-        const li = document.createElement('li');
-        const deleteButton = document.createElement('button');
+        // li를 만들고 그 li에 text를 넣고 그 li를 list(ul)에 넣는다.
+        const li = document.createElement("li")
+        li.textContent = trim;
+        list.append(li)
 
-        deleteButton.textContent = '❌';
-
-        li.textContent = input.value;
-
-
-        // li에 저장된 입력값에 x 버튼 추가하기.
-        // 즉 li와 deletebutton이 합쳐진 하나의 요소가됨.
+        // deleteButton을 만들고 그 버튼에 text X를 넣고 li에 X를 추가, 그 li를 list(ul)에 넣는다.
+        const deleteButton = document.createElement('button')
+        deleteButton.textContent = "❌"
         li.append(deleteButton);
-
-
-        // 하나가 된 li를 list(ul)에 추가한다.
         list.append(li);
 
-        deleteButton.addEventListener('click', function () {
+        // 만든 삭제버튼에 클릭시 이벤트 만들기
+        deleteButton.addEventListener('click', function() {
             list.removeChild(li);
             input.focus();
-            // 삭제후, 입력창에 포커스가 가도록 함.(커서)
-        });
-        
-        input.value = '';
-        // 입력 후, 입력창이 초기화됨. 이건 입력할때만 작동. 
-        // 삭제랑 상관이 없는부분이라.
+
+        })
 
 
-	}
-
-    input.focus();
-    // if문 밖에 있으면, 공백만 입력시에도 커서가 입력창에 유지(입력이 잘 됐던 안됐던 상관없음)
-    // if문 안에 있으면, 입력이 잘 됐을떄만 커서가 입력창에 유지
-    // 즉 공백 입력했으면 커서가 입력창이 아닌 버튼에 가있음.
-
-
+    }
 });
+
+
 

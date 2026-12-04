@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy English steps</title>
+    <meta name="description" content="Learn English easily with us. Do you plan for travel? This site can help you with daily English conversation.">
+    <meta name="author" content="Lee Yanggun">
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="styles/index-large.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script src="scripts/test.js" defer></script>
+</head> 
+<body class="test-page">
+
+    <header>
+        <div>
+            <h1>📗Easy English steps</h1>
+            <p>Your English Learning Activity</p>
+        </div>
+ 
+        <div class="nav">
+            <button id="menu" aria-label="menu"></button>
+            <nav class="nav-flex">
+                <a href="index.html">Home</a>
+                <a href="vocabulary.html">Vocabulary</a>
+                <a href="conversation.html">Conversation</a>
+                <a href="test.html" class="test">Test</a>
+            </nav>
+        </div>
+        
+    </header>
+
+
+    <main>
+        <div class="h3-box2">
+            <h2>Choose the word for 'Korean word' in English!</h2>
+            <form method="get" action="results.html" class="form-grid">
+                <fieldset class="test-voca">
+                    <legend>Vocabulary Test</legend>
+                    <div class="vocaTest-flex">
+                        <label for="airport-voca">1. ' <span class="airport-word-kor"></span> '</label>
+                        <select id="airport-voca" name="airport-voca" required>
+                            <option value="">-- Please select --</option>
+                        </select>
+                    </div>
+                    <div class="vocaTest-flex">
+                        <label for="direction-voca">2. ' <span class="direction-word-kor"></span> '</label>
+                        <select id="direction-voca" name="direction-voca" required>
+                            <option value="">-- Please select --</option>
+                        </select>
+                    </div>
+                    <div class="vocaTest-flex">
+                        <label for="restaurant-voca">3. ' <span class="restaurant-word-kor"></span> '</label>
+                        <select id="restaurant-voca" name="restaurant-voca" required>
+                            <option value="">-- Please select --</option>
+                        </select>
+                    </div>
+                    <div class="vocaTest-flex">
+                        <label for="daily-voca">4. ' <span class="daily-word-kor"></span> '</label>
+                        <select id="daily-voca" name="daily-voca" required>
+                            <option value="">-- Please select --</option>
+                        </select>
+                    </div>
+                </fieldset>
+                
+                
+                <fieldset class="test-conversation">
+                    <legend>Conversation Test</legend>
+                    <div class="vocaTest-flex">
+                        <label for="airport-con">1. ' <span class="airport-con-kor"></span> '</label>
+                        <select id="airport-con" name="airport-con" required>
+                            <option value="">-- Please select --</option>
+                        </select>
+                    </div>
+                    <div class="vocaTest-flex">
+                        <label for="direction-con">2. ' <span class="direction-con-kor"></span> '</label>
+                        <select id="direction-con" name="direction-con" required>
+                            <option value="">-- Please select --</option>
+                        </select>
+                    </div>
+                    <div class="vocaTest-flex">
+                        <label for="restaurant-con">3. ' <span class="restaurant-con-kor"></span> '</label>
+                        <select id="restaurant-con" name="restaurant-con" required>
+                            <option value="">-- Please select --</option>
+                        </select>
+                    </div>
+                    <div class="vocaTest-flex">
+                        <label for="daily-con">4. ' <span class="daily-con-kor"></span> '</label>
+                        <select id="daily-con" name="daily-con" required>
+                            <option value="">-- Please select --</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="full-button">Check and Record your answers</button>
+            </form>
+                
+                
+        </div>
+
+    </main>
+
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span>🚓Lee Yanggun🚓 South Korea</p>
+        <p><span id="lastModified"></span></p>
+    </footer>
+
+</body>
+</html>
