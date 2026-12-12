@@ -1,0 +1,159 @@
+:root {
+    --heading-font: 'sans-serif';
+    --main-font: 'Roboto', sans-serif;
+    --main-blue: darkblue;
+    --main-white: #FFFFFF;
+    --main-black: #000000;
+    --main-red: darkred;
+    --main-orange: rgb(211, 137, 0);
+    --main-green: darkgreen;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: var(--main-blue);
+    color: var(--main-white);
+    justify-content: space-between;
+    align-items: center;
+}
+.h1-size {
+    padding-left: 1rem;
+    font-size: 2rem;
+    font-family: var(--heading-font);
+    font-weight: bold;
+    text-align: center;
+}
+#hamButton {
+    display: block;
+    background-color: var(--main-blue);        
+    position: relative;
+    right: 5px;
+    top: 5px;
+    color: var(--main-white);
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    padding: 0;
+}
+#hamButton::before {
+    content: "☰";
+    font-size: 1.5rem;
+}
+#hamButton.close::before {
+    content: "✖";
+    font-size: 1.5rem;
+}
+#hamButton:hover {
+    color: var(--main-orange);
+}
+
+nav.open {
+    display: flex;
+    max-height: 400px;
+}
+
+nav {
+    display: none;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav a {
+    color: var(--main-white);
+    text-decoration: none;
+    font-family: var(--main-font);
+    text-align: center;
+    padding: 1rem;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+nav a:hover {
+    color: var(--main-orange);
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: var(--main-font);
+    background-color: lightgray;
+}
+
+h1 {
+    text-align: center;
+    font-family: var(--heading-font);
+    color: var(--main-red);
+}
+figure {
+    margin: 0;
+}
+figure img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+}
+figcaption {
+    text-align: center;
+    font-style: italic;
+    font-size: 1.1rem;
+    margin: 0;
+    padding: 0.5rem;
+}
+
+footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: var(--main-font);
+    background-color: var(--main-blue);
+    color: var(--main-white);
+}
+footer p {
+    margin: 0;
+    padding: 1rem;
+    text-align: center;
+    font-family: var(--main-font);
+    font-size: 1.2rem;
+    line-height: 1.2;
+}
+
+@media screen and (max-width: 599px) {
+    nav {
+        width: 100%;
+    }
+
+}
+
+@media screen and (min-width: 600px) {
+    main {
+        h1 {
+            grid-column: 1 / -1;
+        }
+        grid-template-columns: 1fr 1fr;
+    }
+    nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    font-family: var(--main-font);
+    font-weight: bold;
+    text-align: center;
+    }
+    #hamButton {
+        display: none;
+
+    }
+}
+
+
+@media screen and (min-width: 900px) {
+    main {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
