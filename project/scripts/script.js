@@ -58,10 +58,8 @@ const airportConversation = [
 ]
 const directionConversation = [
     {word: "Excuse me. How do I get to the subway station?", meaning: "실례합니다. 지하철역에 어떻게 가나요?"},
-    {word: "go straight", meaning: "직진하다"},
     {word: "Go straight and turn left at the traffic light.", meaning: "쭉 가다가 신호등에서 왼쪽으로 도세요"},
     {word: "Turn left at the light?", meaning: "신호등에서 왼쪽이요"},
-    {word: "traffic light", meaning: "신호등"},
     {word: "That’s right.", meaning: "맞아요."},
     {word: "Excuse me. Where’s the museum?", meaning: "실례합니다. 박물관은 어디예요?"},
     {word: "Turn right here. It’s next to the bank.", meaning: "여기서 오른쪽으로 도세요. 은행 바로 옆에 있어요."},

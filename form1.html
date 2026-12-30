@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Review Page</title>
+    <meta name="description" content="WDD 131 – Product Review Page with Responsive one - Lee Yanggun">
+    <meta name="author" content="Lee Yanggun">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/form-small1.css">
+    <link rel="stylesheet" href="styles/form-large1.css">
+    <script src="scripts/form1.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Product Review</h1>
+    </header>
+
+    <main>
+        <form id="productReview" method="get" action="review1.html">
+            <fieldset id="productSelection">
+                <legend>Product Selection</legend>
+                <select name="productName" id="productName" required>
+                <option value="" disabled selected >Select a Product</option>
+                </select>
+            </fieldset>
+
+            <fieldset id="overallRating">
+                <legend>Overall Rating</legend>
+                <label class="rating">
+                    <input id="rating1"type="radio" for="rating1" name="rating" value="1" required> ☆
+                </label>
+                <label class="rating">
+                    <input id="rating2" type="radio" for="rating2"name="rating" value="2" required> ☆☆
+                </label>
+                <label class="rating">
+                    <input id="rating3" type="radio" for="rating3"name="rating" value="3" required> ☆☆☆
+                </label>
+                <label class="rating">
+                    <input id="rating4" type="radio" for="rating4"name="rating" value="4" required> ☆☆☆☆
+                </label>
+                <label class="rating">
+                    <input id="rating5" type="radio" for="rating5"name="rating" value="5" required> ☆☆☆☆☆
+                </label>
+            </fieldset>
+            <fieldset id="installDate">
+                <legend>Date of installation</legend>
+                <input type="date" id="installDate" name="installDate" required>
+            </fieldset>
+            <fieldset id="useful">
+                <legend>Please Select useful features</legend>
+                <label for="checkbox">
+                    <input type="checkbox" id="checkbox" name="checkbox" value="durability">Durability
+                </label>
+                <label for="checkbox2">
+                    <input type="checkbox" id="checkbox2" name="checkbox" value="design">Design
+                </label>
+                <label for="checkbox3">
+                    <input type="checkbox" id="checkbox3" name="checkbox" value="price">Price
+                </label>
+                <label for="checkbox4">
+                    <input type="checkbox" id="checkbox4" name="checkbox" value="after service">After Service
+                </label>
+            </fieldset>
+
+            <fieldset id="additionalComments">
+                <legend>Additional Comments</legend>
+                <textarea id="comment" name="comment" rows="8" cols="100"></textarea>
+                <label for="userName">Your Name</label>
+                <input type="text" id="userName" name="userName" placeholder="Your Name">
+            </fieldset>
+
+            <input type="submit" value="Post Review" id="submitButton">
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> <span id="lastModified"></span></p>
+    </footer>
+</body>
+</html>
